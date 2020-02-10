@@ -3,6 +3,7 @@
     set SQLITE_PREFIX=D:\src\sqlite-amalgamation-3300100
     cd %SQLITE_PREFIX%
     cl sqlite3.c -link -dll -out:sqlite3.dll
+    lib /out:sqlite3.lib sqlite3.obj
     cl shell.c sqlite3.c -Fesqlite3.exe
 
 # Build PROJ
